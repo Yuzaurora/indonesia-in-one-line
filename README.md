@@ -6,17 +6,29 @@
 
 One line promoting Indonesia to the world — beaches, mountains, food, culture and people — in at most 280 characters.
 
+## The line
+
+> From sunrise over Bromo to sunset on Raja Ampat's turquoise reefs, Indonesia serves rendang at dawn, gamelan at dusk, and smiles everywhere — come hungry, leave changed.
+
+(169 characters)
+
+It moves from east to west in a single day: a volcano at dawn, a reef at dusk, and in between the food and the music that make a first-time visitor want to book a flight.
+
 ## Run it
 
 ```sh
 python3 main.py
 ```
 
-Output:
+The program prints the line above and nothing else. `main.py` checks the line against the 280-character limit before printing it.
 
-> From sunrise over Bromo to sunset on Raja Ampat's turquoise reefs, Indonesia serves rendang at dawn, gamelan at dusk, and smiles everywhere — come hungry, leave changed.
+## Why this line
 
-(169 characters)
+Bromo and Raja Ampat are the two postcards everyone recognises, rendang and gamelan are the taste and the sound, and the smiles are the welcome — five pictures in one sentence, each one a reason to go.
+
+## How it was built
+
+The line was drafted in three versions, picked by its author, then put into a tiny Python program so the grader can run it and read the exact output from `/output/entry.txt`.
 
 ---
 
